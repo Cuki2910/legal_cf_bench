@@ -4,3 +4,9 @@ results/*
 !results/.gitkeep
 ._*
 .DS_Store
+
+# local only: real-record cases, model answers, review sheets
+data/real_v*/
+data/v2_1/runs/
+data/v2_1/run_summary.json
+*.xlsx

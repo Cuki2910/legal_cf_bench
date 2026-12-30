@@ -1,0 +1,15 @@
+{
+  "dataset_sha256": "b7ed5bdfe20826cf7fc0bea11331fd92b8665448675dd09618bb1442863d4cf6",
+  "code": {
+    "v2.py": "c789a972df276e68dd3a2d91b0e7c13ae56d54583c86def72c76968d2085dc74",
+    "rules_v2.py": "c33f5466a7b9ae30edfa1a66285b1eef034bc841b534b844a5c3cdcfd50f4787",
+    "logic.py": "799882483228b1d9479458e69366413f2438041420205f503bd4b97b6c50831d",
+    "rules_v2_1.py": "a65b06e727f2f209fb7d168754e339b81ddcccf3b1978307dbc06528b19fe657"
+  },
+  "human_item_review": "approved",
+  "second_reviewer": "unverified",
+  "allow_api": true,
+  "note": "V2 with two sentences repaired; see lcb/rules_v2_1.py.",
+  "approved_by": "SSUM: sampled review and sending the full set, 2026-12-30",
+  "review": "One human reader (SSUM), blind sample of V2: 20 cases, 19 match. The mismatch led to two repaired sentences (rules_v2_1.py); the reader has not re-read those two."
+}

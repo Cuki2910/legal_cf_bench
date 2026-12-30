@@ -15,6 +15,20 @@ Published review artifacts: [v2 items](data/v2/REVIEW.md), [manifest](data/v2/ma
 
 The original v0 interface below remains available for historical reproduction; its binary gold and explanation proxy were not validated. Do not use v0 to rank models.
 
+## Final phase (December 2026)
+
+The final phase moves the main test to cases written from public UK Street Manager records, under 11 rules adapted from guidance. V2.1, a set of invented rules with two repaired sentences, is the control. The planned runs are finished, and the results are in the course report.
+
+- `docs/FINAL_PLAN.md`: analysis plan, written before any model ran on these sets
+- `lcb/real.py`: validates, runs and scores the real-record cases
+- `lcb/challenger.py`: asks a model for one-fact challenges, makes the blind sheet and scores it ([protocol](docs/CHALLENGER_PROTOCOL.md))
+- `lcb/explain_first.py`: exploratory run with the explanation before the answer, added after the main results were seen
+- `lcb/review.py`, `lcb/figures.py`: blind review sheets and figures (need `openpyxl` and `matplotlib`)
+- `data/v2_1/`: the control set
+- `run_final.sh`: the planned model runs
+
+The real-record cases, model answers and completed review sheets are not published, so this repository alone cannot reproduce the real-record results. The offline tests use toy cases and need no API: `python3 -m unittest discover -s tests`.
+
 ## Midterm report
 
 [Six-page submission PDF](reports/UROP1010_MIDTERM_REPORT_SUBMISSION.pdf) · [LaTeX source](reports/UROP1010_MIDTERM_REPORT_SUBMISSION.tex) · [Detailed experimental supplement](reports/UROP1010_EXPERIMENTAL_SUPPLEMENT.pdf). Compile from `reports/` with XeLaTeX and Times New Roman installed; the original VinUni logo is included in `reports/report_assets/`. The submission includes four paper references and this public branch.
